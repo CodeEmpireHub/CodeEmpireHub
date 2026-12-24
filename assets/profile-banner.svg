@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">CodeEmpireHub — Full-stack development</title>
+<desc id="desc">A dark navy developer portfolio banner with a teal accent and full-stack project focus.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1324"/><stop offset="1" stop-color="#172d42"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#8fc4e6" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+<rect x="68" y="58" width="5" height="170" rx="2.5" fill="#5eead4"/>
+<text x="104" y="85" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#5eead4" letter-spacing="3">DEVELOPER PORTFOLIO</text>
+<text x="100" y="153" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" fill="#f8fafc">CodeEmpireHub</text>
+<text x="104" y="198" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#bfd5e7">Full-stack JavaScript development</text>
+<text x="104" y="237" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#8eb5cc">React  /  Node.js  /  Express  /  MongoDB</text>
+<g fill="none" stroke="#5eead4" stroke-width="3" opacity=".8" stroke-linecap="round" stroke-linejoin="round">
+<rect x="875" y="73" width="100" height="60" rx="10"/><rect x="1020" y="73" width="100" height="60" rx="10"/>
+<rect x="947" y="184" width="100" height="60" rx="10"/>
+<path d="M975 103H1020M1070 133V159H997V184M925 133V159H997"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#d6eeef"><text x="925" y="108">UI</text><text x="1070" y="108">API</text><text x="997" y="220">DATABASE</text></g>
+</svg>
